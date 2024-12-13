@@ -13,6 +13,11 @@ https://nglviewer.org/ngl/api/
 
 https://nglviewer.org/ngl/api/manual/index.html
 
+https://nglviewer.org/ngl/api/manual/structure-data.html
+
+![image](https://github.com/user-attachments/assets/164e0096-1d9f-44e3-8c3b-39f9a6804112)
+
+
 https://barionleg.github.io/primarydock/www/index.php.htm
 
 [![image](https://github.com/user-attachments/assets/63b63677-f72d-4058-a5a1-e28bc232c812)](https://umop.net/)
