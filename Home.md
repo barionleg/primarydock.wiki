@@ -13,6 +13,11 @@ https://nglviewer.org/ngl/api/
 
 https://nglviewer.org/ngl/api/manual/index.html
 
+https://dic.academic.ru/dic.nsf/medic2/21238
+
+![image](https://github.com/user-attachments/assets/aaa8b6dd-40d9-4365-9187-783cf0bbb1ee)
+
+
 https://nglviewer.org/ngl/api/manual/structure-data.html
 
 ![image](https://github.com/user-attachments/assets/164e0096-1d9f-44e3-8c3b-39f9a6804112)
