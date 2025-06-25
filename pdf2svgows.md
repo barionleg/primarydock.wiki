@@ -6,7 +6,7 @@ svg extracted pdf
 
 lokalt: L:\Clones_github\pdf2svgows-master\pdf2svgows-master\dist-64bits
 
-
+source; https://en.wikipedia.org/wiki/X-SAMPA
 
 
 win11 succseed by this way:
