@@ -4,6 +4,10 @@ svg extracted pdf
 
 ![image](https://github.com/user-attachments/assets/b19dff6e-c02d-47b6-bdf6-1e46bfef9f20)
 
+lokalt: L:\Clones_github\pdf2svgows-master\pdf2svgows-master\dist-64bits
+
+
+
 
 win11 succseed by this way:
 
