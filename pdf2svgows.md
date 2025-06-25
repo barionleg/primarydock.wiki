@@ -1,5 +1,10 @@
 [Welcome to the pdf2svgows wiki!](https://github.com/barionleg/pdf2svgows/wiki/Hom)
 
+svg extracted pdf
+
+![image](https://github.com/user-attachments/assets/b19dff6e-c02d-47b6-bdf6-1e46bfef9f20)
+
+
 win11 succseed by this way:
 
 ```
