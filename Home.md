@@ -17,6 +17,28 @@ vanillin.sdf in test/xray mode
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/0daaf2fb-4627-4671-8b55-7234519e6e39" />
 
+file:///L:/WEBB_OFFLINE/odors/MPOB/primaryodors***/blog/category/computation/default.htm
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9de1cf4e-81f8-4008-b265-9280d8c2b3f3" />
+
+file:///L:/WEBB_OFFLINE/odors/opus4/frontdoor/deliver/index/docId/4483/file/diss.pdf
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/358d1822-abfa-4595-8097-aadde3ca9da9" />
+
+
+https://barionleg.github.io/primarydock/sunburstmapsite/blogg/2024.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/8ef239e6-bc22-4db8-995f-cd69efe1ff6b" />
+
+https://primaryodors.org/viewer.php?view=dock&prot=OR51E2&odor=valeric_acid&mode=active
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/10d0b884-aeb0-483b-9659-0e56cc9243ad" />
+
+https://primaryodors.org/note.php?n=acacia
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9389285b-af8d-4290-8004-9b2ff7c6bd9b" />
+
+
 
 https://nglviewer.org/ngl/api/
 
