@@ -1,6 +1,8 @@
 [Welcome to the primarydock wiki!
 ](https://github.com/barionleg/primarydock/wiki/Home/)
 
+if something see right menu: [GLmol barionleg](https://github.com/barionleg/GLmol/wiki)
+
 # primaryodors 
 
 https://barionleg.github.io/primarydock/viewer.htm
