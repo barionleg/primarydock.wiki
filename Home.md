@@ -7,7 +7,16 @@ if something see right menu: [GLmol barionleg](https://github.com/barionleg/GLmo
 
 https://barionleg.github.io/primarydock/viewer.htm
 
+probably need some fixies
+
 ![image](https://github.com/user-attachments/assets/ecb0c9aa-ffb6-4a67-8d35-feaa980bc264)
+
+https://nglviewer.org/ngl/?script=showcase/ferredoxin
+
+vanillin.sdf in test/xray mode
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/0daaf2fb-4627-4671-8b55-7234519e6e39" />
+
 
 https://nglviewer.org/ngl/api/
 
