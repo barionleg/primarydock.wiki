@@ -66,6 +66,10 @@ different mixtures:  https://barionleg.github.io/primarydock/www/mixture.php.htm
 
 cyclopentadecane
 
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/0240bf98-c206-4059-8139-e57d3d5882fb" />
+
+
 to visualise lokalt: file:///L:/WEBB_OFFLINE/odors/mixture.html?mixttl=Mixture&add=08fda22aed1d9e336f97a6a99748e0fd&addwt=#
 
 viewer: file:///L:/WEBB_OFFLINE/odors/viewere0b5.html?url=sdf.php&amp;mol=9374d0d9c132647f38c6d00e4afa01e0
