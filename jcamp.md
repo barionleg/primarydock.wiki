@@ -1,6 +1,8 @@
 [Welcome to the jcamp wiki!](https://github.com/barionleg/jcamp/wiki/Home)
 
-lokalt: M:\WEB\
+lokalt: M:\WEB\wwwind chem
+
+https://fairspectra.net/resources/jcamp-dx/
 
 
 # jcamp
