@@ -1,5 +1,18 @@
 [Welcome to the aroma wiki!](https://github.com/barionleg/aroma/wiki/Home)
 
+Аромат_(физика) Chemie is other: https://en.wikipedia.org/wiki/Flavour_(particle_physics)
+
+https://ru.wikipedia.org/wiki/Аромат_(физика)
+
+other APOMAT values:  https://ru.wikipedia.org/wiki/Аромат_(значения)
+
+Аромат
+
+[Аромат](https://ru.wikipedia.org/wiki/%D0%90%D1%80%D0%BE%D0%BC%D0%B0%D1%82) — приятный запах.
+[Аромат](https://ru.wikipedia.org/w/index.php?title=%D0%90%D1%80%D0%BE%D0%BC%D0%B0%D1%82_(%D0%B0%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC)&action=edit&redlink=1) — альбом белорусского гитариста [Валерия Дидюли](https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%B4%D1%8E%D0%BB%D1%8F,_%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87).
+[Аромат](https://ru.wikipedia.org/wiki/%D0%90%D1%80%D0%BE%D0%BC%D0%B0%D1%82_(%D1%81%D0%B5%D0%BB%D0%BE)) — село в Бахчисарайском районе Крыма.
+[Аромат](https://ru.wikipedia.org/wiki/%D0%90%D1%80%D0%BE%D0%BC%D0%B0%D1%82_(%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0)) — общее название для ряда квантовых чисел, характеризующих тип кварка или лептона.
+
 <img width="447" height="149" alt="image" src="https://github.com/user-attachments/assets/b498c2af-bf87-4150-941f-0f1c5c7fa58c" />
 
 
