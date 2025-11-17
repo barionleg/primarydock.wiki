@@ -1,10 +1,12 @@
 [Welcome to the aroma wiki!](https://github.com/barionleg/aroma/wiki/Home)
 
-Аромат_(физика) Chemie is other: https://en.wikipedia.org/wiki/Flavour_(particle_physics)
+Аромат_(физика) https://en.wikipedia.org/wiki/Flavour_(particle_physics)
 
 https://ru.wikipedia.org/wiki/Аромат_(физика)
 
 other APOMAT values:  https://ru.wikipedia.org/wiki/Аромат_(значения)
+
+Chemie is other: 
 
 Аромат
 
