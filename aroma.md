@@ -1,6 +1,17 @@
 [Welcome to the aroma wiki!](https://github.com/barionleg/aroma/wiki/Home)
 
+<img width="447" height="149" alt="image" src="https://github.com/user-attachments/assets/b498c2af-bf87-4150-941f-0f1c5c7fa58c" />
 
+
+```
+
+{ test = "http://127.0.0.1/aromadock"; if (!is_localhost) $.ajax( { url: test + "/instcheck.php", cache: false, success: function(result) { if (result == "b00d1cca") { website = test; is_localhost = true; do_initial_load(); } }, error: function(result) { do_initial_load(); }
+
+```
+
+https://barionleg.github.io/aroma/viewer.htm
+
+<img width="1365" height="596" alt="image" src="https://github.com/user-attachments/assets/6e999caf-f885-4ce5-a2ca-dbfb32506bc7" />
 
 db_I/O collection:
 
