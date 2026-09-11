@@ -152,6 +152,14 @@ probably need some fixies
 
 ![image](https://github.com/user-attachments/assets/ecb0c9aa-ffb6-4a67-8d35-feaa980bc264)
 
+
+https://primaryodors.org/receptor.php?r=OR11H12
+
+<img width="928" height="509" alt="image" src="https://github.com/user-attachments/assets/6c99c263-176f-49ad-a089-e67ad04097eb" />
+
+___
+___
+
 https://nglviewer.org/ngl/?script=showcase/ferredoxin
 
 vanillin.sdf in test/xray mode
