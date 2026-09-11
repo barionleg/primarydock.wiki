@@ -146,9 +146,11 @@ if something see right menu: [GLmol barionleg](https://github.com/barionleg/GLmo
 
 lokalt:  E:\WEBB_OFFLINE\odors\viewer_php\umop_odors_viewer\viewer870d.html
 
+
+
 https://barionleg.github.io/primarydock/viewer.htm
 
-probably need some fixies
+probably need some fixies:  https://barionleg.github.io/primarydock/www/viewer.php.htm
 
 ![image](https://github.com/user-attachments/assets/ecb0c9aa-ffb6-4a67-8d35-feaa980bc264)
 
