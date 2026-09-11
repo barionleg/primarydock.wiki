@@ -144,6 +144,8 @@ if something see right menu: [GLmol barionleg](https://github.com/barionleg/GLmo
 
 # primaryodors 
 
+lokalt:  E:\WEBB_OFFLINE\odors\viewer_php\umop_odors_viewer\viewer870d.html
+
 https://barionleg.github.io/primarydock/viewer.htm
 
 probably need some fixies
