@@ -1,5 +1,10 @@
 [Welcome to the craigplot wiki!](https://github.com/barionleg/craigplot/wiki/Home)
 
+lokalt:
+
+E:/WEBB_OFFLINE/odors/viewer_php/umop_odors_viewer/viewer870d.html
+
+
 
 https://barionleg.github.io/craigplot/
 
